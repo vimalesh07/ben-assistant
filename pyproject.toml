@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ben-assistant"
+version = "0.1.0"
+description = "Python assistant for Spotify desktop automation"
+requires-python = ">=3.10"
+dependencies = [
+  "pywinauto>=0.6.8",
+  "psutil>=5.9.0",
+  "pyautogui>=0.9.0",
+  "pygetwindow>=0.0.9",
+  "keyboard>=0.13.0",
+  "pyperclip>=1.8.0"
+]
+
+[project.optional-dependencies]
+voice = [
+  "faster-whisper>=1.0.0",
+  "sounddevice>=0.4.6",
+  "numpy>=1.24.0",
+  "pyttsx3>=2.90",
+  "pywebview>=5.0",
+  "webrtcvad-wheels>=2.0.14"
+]
+
+[tool.setuptools.packages.find]
+include = ["ben_assistant*"]
+exclude = ["logs*", "tests*", "tools*"]
+
+[tool.setuptools.package-data]
+ben_assistant = [
+  "app_aliases.json",
+  "profiles.json",
+  "command_phrases.json",
+  "speech_confusions.json",
+  "whatsapp_contacts.json",
+  "routines.json",
+  "ui/dist/index.html",
+  "ui/dist/assets/*",
+]
+
+[project.scripts]
+ben = "ben_assistant.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"

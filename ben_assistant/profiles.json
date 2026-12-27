@@ -1,0 +1,39 @@
+{
+  "default": {
+    "display_name": "Default",
+    "response_style": "minimal",
+    "hud_colors": {"accent": "#58e7ff"},
+    "animation_intensity": 1.0,
+    "tts_rate": 175,
+    "tts_volume": 1.0
+  },
+  "jarvis": {
+    "display_name": "Jarvis",
+    "response_style": "natural",
+    "hud_colors": {"accent": "#58e7ff"},
+    "animation_intensity": 1.2,
+    "persona": "polished, calm, and precise"
+  },
+  "coding": {
+    "display_name": "Coding",
+    "response_style": "minimal",
+    "hud_colors": {"accent": "#77ff9f"},
+    "workflow": [{"action": "play_playlist", "arguments": {"query": "$favorite_playlist"}}],
+    "persona": "concise and engineering-focused"
+  },
+  "focus": {
+    "display_name": "Focus",
+    "response_style": "minimal",
+    "animation_intensity": 0.5,
+    "tts_rate": 165,
+    "workflow": [{"action": "set_system_volume", "arguments": {"level": "$preferred_volume"}}]
+  },
+  "night": {
+    "display_name": "Night",
+    "response_style": "minimal",
+    "hud_colors": {"accent": "#8f7cff"},
+    "animation_intensity": 0.25,
+    "tts_rate": 155,
+    "tts_volume": 0.65
+  }
+}

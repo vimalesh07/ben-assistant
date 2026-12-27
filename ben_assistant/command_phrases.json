@@ -1,0 +1,797 @@
+{
+  "version": 1,
+  "intents": [
+    {
+      "canonical": "system.time",
+      "action": "time_status",
+      "examples": [
+        "what time is it",
+        "tell me the time",
+        "current time",
+        "time now"
+      ],
+      "keywords": [
+        "time"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "system.date",
+      "action": "date_status",
+      "examples": [
+        "what is the date",
+        "today's date",
+        "tell me the date"
+      ],
+      "keywords": [
+        "date"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "system.battery",
+      "action": "battery_status",
+      "examples": [
+        "what's my battery",
+        "how much battery is left",
+        "battery percentage",
+        "battery status"
+      ],
+      "keywords": [
+        "battery",
+        "charge"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "assistant.listening",
+      "action": "listening_status",
+      "examples": [
+        "are you listening",
+        "can you hear me",
+        "are you there"
+      ],
+      "keywords": [
+        "listening",
+        "hear"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "assistant.stop",
+      "action": "voice.exit",
+      "examples": [
+        "stop listening",
+        "ben stop listening",
+        "exit ben",
+        "quit ben"
+      ],
+      "keywords": [
+        "stop",
+        "exit",
+        "quit"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.open",
+      "action": "open_spotify",
+      "examples": [
+        "open spotify",
+        "start spotify",
+        "launch spotify",
+        "can you open spotify"
+      ],
+      "keywords": [
+        "spotify"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.close",
+      "action": "close_spotify",
+      "examples": [
+        "close spotify",
+        "quit spotify",
+        "exit spotify"
+      ],
+      "keywords": [
+        "spotify",
+        "close"
+      ],
+      "risk": "medium"
+    },
+    {
+      "canonical": "spotify.pause",
+      "action": "pause",
+      "examples": [
+        "pause",
+        "pause the music",
+        "stop the song for a moment"
+      ],
+      "keywords": [
+        "pause",
+        "music",
+        "song"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.resume",
+      "action": "resume",
+      "examples": [
+        "resume",
+        "resume the music",
+        "continue playing"
+      ],
+      "keywords": [
+        "resume",
+        "continue"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.next",
+      "action": "next",
+      "examples": [
+        "next song",
+        "skip this song",
+        "play the next track"
+      ],
+      "keywords": [
+        "next",
+        "skip"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.previous",
+      "action": "previous",
+      "examples": [
+        "previous song",
+        "go back",
+        "play the previous track"
+      ],
+      "keywords": [
+        "previous",
+        "back"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.volume",
+      "action": "set_volume",
+      "examples": [
+        "volume 50",
+        "set spotify volume to 50",
+        "make the music 50 percent"
+      ],
+      "keywords": [
+        "volume",
+        "percent"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.play_song",
+      "action": "play",
+      "examples": [
+        "play a song",
+        "play enter sandman",
+        "start the song"
+      ],
+      "keywords": [
+        "play",
+        "song"
+      ],
+      "risk": "low",
+      "entity": "query"
+    },
+    {
+      "canonical": "spotify.playlist",
+      "action": "play_playlist",
+      "examples": [
+        "play my playlist",
+        "start the chill playlist",
+        "play playlist chill vibes"
+      ],
+      "keywords": [
+        "play",
+        "playlist"
+      ],
+      "risk": "low",
+      "entity": "query"
+    },
+    {
+      "canonical": "spotify.shuffle",
+      "action": "shuffle_on",
+      "examples": [
+        "shuffle",
+        "turn on shuffle",
+        "shuffle the playlist"
+      ],
+      "keywords": [
+        "shuffle"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "spotify.repeat",
+      "action": "repeat_on",
+      "examples": [
+        "repeat",
+        "turn on repeat",
+        "repeat the music"
+      ],
+      "keywords": [
+        "repeat"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "chrome.open",
+      "action": "chrome_open",
+      "examples": [
+        "open chrome",
+        "start chrome",
+        "launch chrome"
+      ],
+      "keywords": [
+        "chrome"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "chrome.search",
+      "action": "chrome_search",
+      "examples": [
+        "search google for python",
+        "google python",
+        "search chrome for python"
+      ],
+      "keywords": [
+        "search",
+        "google",
+        "chrome"
+      ],
+      "risk": "low",
+      "entity": "query"
+    },
+    {
+      "canonical": "whatsapp.open",
+      "action": "whatsapp_desktop_open",
+      "examples": [
+        "open whatsapp",
+        "launch whatsapp",
+        "start whatsapp"
+      ],
+      "keywords": [
+        "whatsapp"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "whatsapp.message",
+      "action": "chrome_whatsapp_message_self",
+      "examples": [
+        "message me hello",
+        "send hello to myself",
+        "text me hello"
+      ],
+      "keywords": [
+        "message",
+        "send",
+        "text"
+      ],
+      "risk": "high",
+      "entity": "message"
+    },
+    {
+      "canonical": "app.open",
+      "action": "open_app",
+      "examples": [
+        "open calculator",
+        "launch the calculator",
+        "i need a calculator",
+        "start calculator"
+      ],
+      "keywords": [
+        "open",
+        "launch",
+        "start",
+        "need"
+      ],
+      "risk": "low",
+      "entity": "name"
+    },
+    {
+      "canonical": "app.close",
+      "action": "close_app",
+      "examples": [
+        "close calculator",
+        "quit calculator",
+        "exit calculator"
+      ],
+      "keywords": [
+        "close",
+        "quit",
+        "exit"
+      ],
+      "risk": "high",
+      "entity": "name"
+    },
+    {
+      "canonical": "system.lock",
+      "action": "lock_computer",
+      "examples": [
+        "lock the computer",
+        "lock my pc",
+        "lock the system"
+      ],
+      "keywords": [
+        "lock"
+      ],
+      "risk": "high"
+    },
+    {
+      "canonical": "system.sleep",
+      "action": "sleep_computer",
+      "examples": [
+        "sleep the computer",
+        "put the pc to sleep"
+      ],
+      "keywords": [
+        "sleep"
+      ],
+      "risk": "high"
+    },
+    {
+      "canonical": "news.headlines",
+      "action": "news_fetch",
+      "examples": [
+        "entertainment news",
+        "latest technology headlines",
+        "top three world news stories",
+        "what happened around the world today"
+      ],
+      "keywords": [
+        "news",
+        "headlines",
+        "stories",
+        "updates"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "news.search",
+      "action": "news_fetch",
+      "examples": [
+        "news about artificial intelligence",
+        "news about time management"
+      ],
+      "keywords": [
+        "news",
+        "about"
+      ],
+      "risk": "low",
+      "entity": "topic"
+    },
+    {
+      "canonical": "assistant.capabilities",
+      "action": "capabilities",
+      "examples": [
+        "what can you do",
+        "help",
+        "show capabilities"
+      ],
+      "keywords": [
+        "help",
+        "capabilities"
+      ],
+      "risk": "low"
+    },
+    {
+      "canonical": "assistant.cancel",
+      "action": "cancel_pending",
+      "examples": [
+        "cancel",
+        "never mind",
+        "stop that"
+      ],
+      "keywords": [
+        "cancel"
+      ],
+      "risk": "low"
+    }
+  ],
+  "coverage": {
+    "battery_status": [
+      "what's my battery",
+      "how much battery is left"
+    ],
+    "cancel_pending": [
+      "cancel",
+      "never mind"
+    ],
+    "capabilities": [
+      "what can you do",
+      "show capabilities"
+    ],
+    "chrome_close": [
+      "close chrome",
+      "quit chrome"
+    ],
+    "chrome_maximize": [
+      "maximize chrome",
+      "make chrome full screen"
+    ],
+    "chrome_minimize": [
+      "minimize chrome",
+      "hide chrome"
+    ],
+    "chrome_open": [
+      "open chrome",
+      "launch chrome"
+    ],
+    "chrome_search": [
+      "search google for Python",
+      "search chrome for Python"
+    ],
+    "chrome_whatsapp_message_self": [
+      "message me hello",
+      "msg me to hii"
+    ],
+    "close_app": [
+      "close calculator",
+      "quit calculator"
+    ],
+    "close_spotify": [
+      "close spotify",
+      "quit spotify"
+    ],
+    "current_song": [
+      "what song is playing",
+      "what is the current track"
+    ],
+    "date_status": [
+      "what is the date",
+      "tell me today's date"
+    ],
+    "decrease_volume": [
+      "volume down",
+      "make the music quieter"
+    ],
+    "increase_volume": [
+      "volume up",
+      "make the music louder"
+    ],
+    "like_song": [
+      "like this song",
+      "like the current track"
+    ],
+    "listening_status": [
+      "are you listening",
+      "can you hear me"
+    ],
+    "lock_computer": [
+      "lock the computer",
+      "lock my pc"
+    ],
+    "mute": [
+      "mute spotify",
+      "mute the music"
+    ],
+    "mute_system_volume": [
+      "mute system volume",
+      "mute the computer"
+    ],
+    "news_fetch": [
+      "entertainment news",
+      "top three world news stories"
+    ],
+    "news_followup": [
+      "explain the first story",
+      "open its source"
+    ],
+    "next": [
+      "next song",
+      "skip this track"
+    ],
+    "open_app": [
+      "open calculator",
+      "launch the calculator"
+    ],
+    "open_spotify": [
+      "open spotify",
+      "launch spotify"
+    ],
+    "pause": [
+      "pause",
+      "pause the music"
+    ],
+    "play": [
+      "play Enter Sandman",
+      "start the song Mobsta"
+    ],
+    "play_liked_songs": [
+      "play liked songs",
+      "open my liked songs"
+    ],
+    "play_playlist": [
+      "play playlist chill vibes",
+      "start my favorite playlist"
+    ],
+    "play_top_result": [
+      "play top result",
+      "play first song"
+    ],
+    "previous": [
+      "previous song",
+      "go back one track"
+    ],
+    "profile_activate": [
+      "activate focus mode",
+      "switch to coding mode"
+    ],
+    "profile_status": [
+      "what mode are you in",
+      "current mode"
+    ],
+    "remember_preference": [
+      "remember my preferred volume is 35",
+      "remember my favorite playlist is chill"
+    ],
+    "repeat_last_response": [
+      "repeat that",
+      "say that again"
+    ],
+    "repeat_off": [
+      "turn repeat off",
+      "disable repeat"
+    ],
+    "repeat_on": [
+      "turn repeat on",
+      "enable repeat"
+    ],
+    "repeat_playlist": [
+      "repeat the playlist",
+      "repeat this album"
+    ],
+    "repeat_track": [
+      "repeat this song",
+      "repeat the current track"
+    ],
+    "resume": [
+      "resume",
+      "continue the music"
+    ],
+    "search": [
+      "search spotify for Mobsta",
+      "find Mobsta on spotify"
+    ],
+    "search_and_play": [
+      "search and play Mobsta",
+      "find and play Mobsta"
+    ],
+    "set_system_volume": [
+      "set system volume to 40",
+      "make computer volume 40 percent"
+    ],
+    "set_volume": [
+      "volume 40",
+      "set spotify volume to 40"
+    ],
+    "shuffle_off": [
+      "turn shuffle off",
+      "disable shuffle"
+    ],
+    "shuffle_on": [
+      "turn shuffle on",
+      "shuffle the playlist"
+    ],
+    "sleep_computer": [
+      "sleep the computer",
+      "put my pc to sleep"
+    ],
+    "spotify_maximize": [
+      "maximize spotify",
+      "make spotify full screen"
+    ],
+    "spotify_minimize": [
+      "minimize spotify",
+      "hide spotify"
+    ],
+    "spotify_status": [
+      "spotify status",
+      "is spotify running"
+    ],
+    "time_status": [
+      "what time is it",
+      "tell me the time"
+    ],
+    "unlike_song": [
+      "unlike this song",
+      "unlike the current track"
+    ],
+    "unmute": [
+      "unmute spotify",
+      "unmute the music"
+    ],
+    "unmute_system_volume": [
+      "unmute system volume",
+      "unmute the computer"
+    ],
+    "web_research": [
+      "research quantum computing",
+      "explain today's AI announcement"
+    ],
+    "web_research_followup": [
+      "tell me more",
+      "make the explanation simpler"
+    ],
+    "web_search_visible": [
+      "google hydrogen batteries",
+      "search google for hydrogen batteries"
+    ],
+    "browser_close_active_tab": [
+      "close the research tab",
+      "close the search tab"
+    ],
+    "browser_focus_search": [
+      "go back to the search results",
+      "return to the search results"
+    ],
+    "browser_list_tabs": [
+      "show my open BEN tabs",
+      "list BEN tabs"
+    ],
+    "browser_open_result": [
+      "open result two",
+      "open result three"
+    ],
+    "comparison": [
+      "compare movies and anime",
+      "compare hydrogen cars and electric cars"
+    ],
+    "files_find": [
+      "find my resume",
+      "find my report"
+    ],
+    "files_copy": [
+      "copy \"C:\\temp\\report.pdf\" to \"C:\\Users\\Public\\Documents\"",
+      "copy \"C:\\temp\\notes.txt\" to \"D:\\backup\""
+    ],
+    "files_move": [
+      "move \"C:\\temp\\report.pdf\" to \"D:\\reports\"",
+      "move \"C:\\temp\\notes.txt\" to \"D:\\backup\""
+    ],
+    "files_open_folder": [
+      "open Downloads",
+      "open Documents"
+    ],
+    "files_recent_pdfs": [
+      "show recent PDFs",
+      "show my recent PDFs"
+    ],
+    "reminder_add": [
+      "remind me at 6 PM to call Ravi",
+      "remind me tomorrow to study"
+    ],
+    "reminder_cancel": [
+      "cancel the second reminder",
+      "cancel the first reminder"
+    ],
+    "reminder_list": [
+      "show my reminders",
+      "list my reminders"
+    ],
+    "timer_set": [
+      "set a timer for 25 minutes",
+      "set a timer for 30 seconds"
+    ],
+    "routine_start": [
+      "start study mode",
+      "prepare movie night"
+    ],
+    "whatsapp_desktop_close": [
+      "close WhatsApp Desktop",
+      "exit WhatsApp Desktop"
+    ],
+    "whatsapp_desktop_open": [
+      "open WhatsApp Desktop",
+      "start WhatsApp Desktop"
+    ],
+    "whatsapp_draft": [
+      "draft a message to Arun saying I will arrive at six",
+      "draft \"call me\" to Ravi"
+    ],
+    "whatsapp_open_chat": [
+      "open my chat with Arun",
+      "open my chat with Ravi"
+    ],
+    "whatsapp_reply_draft": [
+      "draft reply \"Okay, I will call later\"",
+      "draft reply \"Thank you\""
+    ],
+    "whatsapp_reply_send": [
+      "reply \"Okay, I will call later\"",
+      "reply \"Thank you\""
+    ],
+    "whatsapp_send": [
+      "send \"I reached safely\" to Ravi",
+      "message \"hello\" to Arun"
+    ],
+    "whatsapp_send_file": [
+      "send file \"C:\\temp\\report.pdf\" to Arun",
+      "send file \"C:\\temp\\notes.txt\" to Ravi"
+    ],
+    "whatsapp_status": [
+      "is WhatsApp available",
+      "WhatsApp status"
+    ],
+    "youtube_close": [
+      "close YouTube",
+      "exit YouTube"
+    ],
+    "youtube_exit_fullscreen": [
+      "exit fullscreen",
+      "leave YouTube fullscreen"
+    ],
+    "youtube_fullscreen": [
+      "make it fullscreen",
+      "fullscreen YouTube"
+    ],
+    "youtube_mute": [
+      "mute the video",
+      "mute YouTube"
+    ],
+    "youtube_next": [
+      "next YouTube video",
+      "skip the YouTube video"
+    ],
+    "youtube_open": [
+      "open YouTube",
+      "start YouTube"
+    ],
+    "youtube_open_channel": [
+      "open the Python channel on YouTube",
+      "find the NASA channel on YouTube"
+    ],
+    "youtube_open_result": [
+      "open the third YouTube result",
+      "open the second YouTube result"
+    ],
+    "youtube_pause": [
+      "pause YouTube",
+      "pause the video"
+    ],
+    "youtube_play_top_result": [
+      "play the top YouTube result",
+      "play first YouTube result"
+    ],
+    "youtube_play_video": [
+      "play the Spider-Man trailer on YouTube",
+      "play Python tutorials on YouTube"
+    ],
+    "youtube_previous": [
+      "previous YouTube video",
+      "go to the previous video"
+    ],
+    "youtube_resume": [
+      "resume YouTube",
+      "continue the video"
+    ],
+    "youtube_search": [
+      "search YouTube for Python tutorials",
+      "search YouTube for movie trailers"
+    ],
+    "youtube_status": [
+      "YouTube status",
+      "is YouTube active"
+    ],
+    "youtube_unmute": [
+      "unmute the video",
+      "unmute YouTube"
+    ]
+  }
+}

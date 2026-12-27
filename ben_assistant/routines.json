@@ -1,0 +1,19 @@
+{
+  "study": {
+    "profile": "focus",
+    "timer_minutes": 25,
+    "response": "Study mode is ready: one 25-minute focus block. What subject are we working on?"
+  },
+  "coding": {
+    "profile": "coding",
+    "response": "Coding mode is active. What are we building or debugging?"
+  },
+  "morning briefing": {
+    "profile": "default",
+    "response": "Morning briefing is ready. Ask for world, India, technology, business, or another news focus."
+  },
+  "movie night": {
+    "profile": "night",
+    "response": "Movie-night mode is ready. Which movie or genre should I check?"
+  }
+}

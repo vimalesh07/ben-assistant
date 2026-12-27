@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "categories": {
+    "entertainment": {
+      "forms": [
+        "entertainment",
+        "intertainment",
+        "enter time on",
+        "enter ten men",
+        "entertainment use",
+        "movie",
+        "movies",
+        "cinema",
+        "film"
+      ],
+      "requires_any": ["news", "headlines", "stories", "updates", "use"]
+    },
+    "technology": {
+      "forms": ["technology", "tech", "technical"],
+      "requires_any": ["news", "headlines", "updates", "stories"]
+    },
+    "business": {
+      "forms": ["business", "markets", "market"],
+      "requires_any": ["news", "headlines", "updates", "stories"]
+    },
+    "science": {
+      "forms": ["science", "scientific"],
+      "requires_any": ["news", "headlines", "updates", "stories"]
+    },
+    "sports": {
+      "forms": ["sports", "sport"],
+      "requires_any": ["news", "headlines", "updates", "stories"]
+    },
+    "tamil nadu": {
+      "forms": ["tamil nadu", "tamilnadu", "tamil naadu"],
+      "requires_any": ["news", "headlines", "updates", "stories"]
+    },
+    "india": {
+      "forms": ["india", "indian"],
+      "requires_any": ["news", "headlines", "updates", "stories"]
+    },
+    "world": {
+      "forms": ["world", "around the world", "global"],
+      "requires_any": ["news", "headlines", "updates", "stories", "happened"]
+    }
+  }
+}
